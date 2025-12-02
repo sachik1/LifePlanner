@@ -1,0 +1,111 @@
+2025-12-01 18:04:38,876 [ERROR] models.storage - Failed to load users: Expecting value: line 1 column 1 (char 0)
+2025-12-01 18:06:09,787 [INFO] models.storage - Loaded 0 users from storage.
+2025-12-01 18:06:30,843 [INFO] models.storage - Loaded 0 users from storage.
+2025-12-01 18:06:40,302 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:06:40,303 [INFO] gui.login_view - Created new user 'sachi'.
+2025-12-01 18:07:31,306 [INFO] gui.main_view - User 'sachi' added task 'finish hw'
+2025-12-01 18:07:31,309 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:07:47,756 [INFO] gui.main_view - User 'sachi' added task 'finish projec'
+2025-12-01 18:07:47,757 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:08:27,086 [INFO] gui.main_view - User 'sachi' added task 'math hw 1.1'
+2025-12-01 18:08:27,087 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:12:24,420 [INFO] models.storage - Loaded 1 users from storage.
+2025-12-01 18:12:37,093 [INFO] gui.login_view - User 'sachi' logged in.
+2025-12-01 18:15:29,730 [INFO] gui.main_view - User 'sachi' updated task 'finish project'
+2025-12-01 18:15:29,735 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:15:33,677 [INFO] gui.main_view - User 'sachi' deleted task 'finish project'
+2025-12-01 18:15:33,679 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:15:39,056 [INFO] gui.main_view - User 'sachi' marked task 'finish hw' as completed
+2025-12-01 18:15:39,058 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:15:41,656 [INFO] gui.main_view - User 'sachi' marked task 'finish hw' as incomplete
+2025-12-01 18:15:41,659 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:15:44,006 [INFO] gui.main_view - User 'sachi' marked task 'math hw 1.1' as completed
+2025-12-01 18:15:44,008 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:15:46,224 [INFO] gui.main_view - User 'sachi' marked task 'math hw 1.1' as incomplete
+2025-12-01 18:15:46,227 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:15:47,706 [INFO] gui.main_view - User 'sachi' marked task 'math hw 1.1' as completed
+2025-12-01 18:15:47,707 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:15:50,073 [INFO] gui.main_view - User 'sachi' marked task 'math hw 1.1' as incomplete
+2025-12-01 18:15:50,075 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:15:51,522 [INFO] gui.main_view - User 'sachi' marked task 'finish hw' as completed
+2025-12-01 18:15:51,523 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:15:52,961 [INFO] gui.main_view - User 'sachi' marked task 'finish hw' as incomplete
+2025-12-01 18:15:52,962 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:17:58,654 [INFO] models.storage - Loaded 1 users from storage.
+2025-12-01 18:18:04,454 [INFO] gui.login_view - User 'sachi' logged in.
+2025-12-01 18:18:32,925 [INFO] gui.main_view - User 'sachi' toggled task 'math hw 1.1' to completed
+2025-12-01 18:18:32,929 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:18:33,404 [INFO] gui.main_view - User 'sachi' toggled task 'math hw 1.1' to incomplete
+2025-12-01 18:18:33,406 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:18:33,953 [INFO] gui.main_view - User 'sachi' toggled task 'finish hw' to completed
+2025-12-01 18:18:33,963 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:18:34,356 [INFO] gui.main_view - User 'sachi' toggled task 'finish hw' to incomplete
+2025-12-01 18:18:34,358 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:18:40,662 [INFO] models.storage - Loaded 1 users from storage.
+2025-12-01 18:18:43,026 [INFO] gui.login_view - User 'sachi' logged in.
+2025-12-01 18:19:20,211 [INFO] gui.main_view - User 'sachi' added task 'jobs'
+2025-12-01 18:19:20,214 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:19:28,044 [INFO] gui.main_view - User 'sachi' added task 'DO NOW'
+2025-12-01 18:19:28,046 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:20:08,272 [INFO] gui.main_view - User 'sachi' deleted task 'math hw 1.1'
+2025-12-01 18:20:08,274 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:20:25,002 [INFO] gui.main_view - User 'sachi' deleted task 'finish hw'
+2025-12-01 18:20:25,004 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:24:12,917 [INFO] models.storage - Loaded 1 users from storage.
+2025-12-01 18:24:18,231 [INFO] gui.login_view - User 'sachi' logged in.
+2025-12-01 18:27:53,532 [INFO] models.storage - Loaded 1 users from storage.
+2025-12-01 18:32:00,200 [INFO] gui.login_view - User 'sachi' logged in.
+2025-12-01 18:32:02,136 [INFO] models.storage - Loaded 1 users from storage.
+2025-12-01 18:32:19,316 [INFO] gui.login_view - User 'sachi' logged in.
+2025-12-01 18:32:50,883 [INFO] gui.main_view - User 'sachi' toggled task 'jobs' to completed
+2025-12-01 18:32:50,885 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:32:59,782 [INFO] gui.main_view - User 'sachi' toggled task 'jobs' to incomplete
+2025-12-01 18:32:59,782 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:36:39,095 [INFO] models.storage - Loaded 1 users from storage.
+2025-12-01 18:36:41,989 [INFO] gui.login_view - User 'sachi' logged in.
+2025-12-01 18:36:46,322 [INFO] gui.main_view - User 'sachi' toggled task 'jobs' to completed
+2025-12-01 18:36:46,325 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:36:57,222 [INFO] gui.main_view - User 'sachi' toggled task 'DO NOW' to completed
+2025-12-01 18:36:57,225 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:36:57,706 [INFO] gui.main_view - User 'sachi' toggled task 'DO NOW' to incomplete
+2025-12-01 18:36:57,707 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:36:59,005 [INFO] gui.main_view - User 'sachi' toggled task 'DO NOW' to completed
+2025-12-01 18:36:59,007 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:36:59,722 [INFO] gui.main_view - User 'sachi' toggled task 'jobs' to incomplete
+2025-12-01 18:36:59,723 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:37:01,671 [INFO] gui.main_view - User 'sachi' toggled task 'DO NOW' to incomplete
+2025-12-01 18:37:01,673 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:37:22,623 [INFO] gui.main_view - User 'sachi' toggled task 'jobs' to completed
+2025-12-01 18:37:22,625 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:37:29,106 [INFO] gui.main_view - User 'sachi' toggled task 'jobs' to incomplete
+2025-12-01 18:37:29,107 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:37:32,872 [INFO] gui.main_view - User 'sachi' toggled task 'jobs' to completed
+2025-12-01 18:37:32,874 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:37:33,291 [INFO] gui.main_view - User 'sachi' toggled task 'jobs' to incomplete
+2025-12-01 18:37:33,293 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:42:17,991 [INFO] models.storage - Loaded 1 users from storage.
+2025-12-01 18:42:22,562 [INFO] gui.login_view - User 'sachi' logged in.
+2025-12-01 18:42:26,778 [INFO] gui.main_view - User 'sachi' toggled task 'jobs' to completed
+2025-12-01 18:42:26,780 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:42:46,245 [INFO] gui.main_view - User 'sachi' toggled task 'jobs' to incomplete
+2025-12-01 18:42:46,247 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:42:48,112 [INFO] gui.main_view - User 'sachi' toggled task 'jobs' to completed
+2025-12-01 18:42:48,114 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:43:03,546 [INFO] gui.main_view - User 'sachi' toggled task 'DO NOW' to completed
+2025-12-01 18:43:03,548 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:43:08,565 [INFO] gui.main_view - User 'sachi' toggled task 'jobs' to incomplete
+2025-12-01 18:43:08,566 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:43:14,461 [INFO] gui.main_view - User 'sachi' toggled task 'DO NOW' to incomplete
+2025-12-01 18:43:14,463 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:47:35,108 [INFO] models.storage - Loaded 1 users from storage.
+2025-12-01 18:47:40,441 [INFO] models.storage - Loaded 1 users from storage.
+2025-12-01 18:47:51,651 [INFO] gui.login_view - User 'sachi' logged in.
+2025-12-01 18:48:51,769 [INFO] gui.main_view - User 'sachi' toggled task 'jobs' to completed
+2025-12-01 18:48:51,773 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:52:56,881 [INFO] models.storage - Loaded 1 users from storage.
+2025-12-01 18:53:07,758 [INFO] gui.login_view - User 'sachi' logged in.
+2025-12-01 18:53:25,815 [INFO] gui.main_view - User 'sachi' added task 'h'
+2025-12-01 18:53:25,818 [INFO] models.storage - Saved 1 users to storage.
+2025-12-01 18:54:22,025 [INFO] models.storage - Loaded 1 users from storage.
+2025-12-01 18:54:27,176 [INFO] gui.login_view - User 'sachi' logged in.
+2025-12-01 18:57:33,356 [INFO] models.storage - Loaded 1 users from storage.

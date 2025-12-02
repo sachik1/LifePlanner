@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "username": "sachi",
+      "tasks": [
+        {
+          "task_id": "412e7ece-9edd-4a7a-8fc5-57484e3c3596",
+          "title": "jobs",
+          "description": "",
+          "deadline": null,
+          "priority": "Low",
+          "category": "General",
+          "completed": true,
+          "type": "task"
+        },
+        {
+          "task_id": "ccddc294-6be2-4bed-a704-b5fe483ae876",
+          "title": "DO NOW",
+          "description": "",
+          "deadline": null,
+          "priority": "High",
+          "category": "General",
+          "completed": false,
+          "type": "task"
+        },
+        {
+          "task_id": "ebb46a30-894d-40b0-a5a4-6683a55ecc14",
+          "title": "h",
+          "description": "",
+          "deadline": null,
+          "priority": "High",
+          "category": "Math",
+          "completed": false,
+          "type": "task"
+        }
+      ]
+    }
+  ]
+}
